@@ -1,0 +1,24 @@
+body{
+    display: flex;
+}
+.card{
+    width: 400px;
+    height: 500px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: blue;
+    margin: 0 auto;
+}
+p::before{
+    content: "Biography: ";
+    font-weight: bold;
+    font-size: 20px;
+    color: rgb(255, 0, 225);
+}
+.card:hover{
+  padding: 20px;
+}
+.card:first-child{
+    border: 5px solid black;
+}
